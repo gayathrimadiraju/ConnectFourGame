@@ -1,0 +1,14 @@
+/Users/gayathrim/RiderProjects/Connect4Game/bin/Debug/net9.0/Connect4Game
+/Users/gayathrim/RiderProjects/Connect4Game/bin/Debug/net9.0/Connect4Game.deps.json
+/Users/gayathrim/RiderProjects/Connect4Game/bin/Debug/net9.0/Connect4Game.runtimeconfig.json
+/Users/gayathrim/RiderProjects/Connect4Game/bin/Debug/net9.0/Connect4Game.dll
+/Users/gayathrim/RiderProjects/Connect4Game/bin/Debug/net9.0/Connect4Game.pdb
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/Connect4Game.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/Connect4Game.AssemblyInfoInputs.cache
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/Connect4Game.AssemblyInfo.cs
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/Connect4Game.csproj.CoreCompileInputs.cache
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/Connect4Game.dll
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/refint/Connect4Game.dll
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/Connect4Game.pdb
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/Connect4Game.genruntimeconfig.cache
+/Users/gayathrim/RiderProjects/Connect4Game/obj/Debug/net9.0/ref/Connect4Game.dll
